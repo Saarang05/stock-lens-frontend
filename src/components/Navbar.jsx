@@ -1,12 +1,17 @@
-// src/components/Navbar.jsx
 import React from "react";
 
-function Navbar() {
+export default function Navbar() {
   return (
-    <nav className="bg-indigo-600 p-4 text-white shadow-md">
-      <h1 className="text-2xl font-bold">📊 Stock Lens</h1>
-    </nav>
+    <div className="flex items-center justify-between bg-gray-900 text-white px-6 py-4 shadow">
+      <h1 className="text-xl font-bold">📊 Stock Lens</h1>
+      <div className="flex items-center space-x-4">
+        <span className="text-sm">Hello, Saarang</span>
+        <img
+          src="https://i.pravatar.cc/40"
+          alt="profile"
+          className="w-10 h-10 rounded-full border border-gray-600"
+        />
+      </div>
+    </div>
   );
 }
-
-export default Navbar;
